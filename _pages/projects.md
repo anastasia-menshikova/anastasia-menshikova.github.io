@@ -17,6 +17,6 @@ author_profile: true
 (available upon request)
 
 Kunkeler, T., **Menshikova, A.**, & Nylén, A. (2026) *Capital and the Transition from Upper Secondary to Higher Education in Computing*
-R&R at ACM Transactions on Computing Education
+(R&R at ACM Transactions on Computing Education)
 
 **Menshikova, A.**, Vega, D., & Nylén, A. (2026) *Media discourse and the persistence of gender inequality in computer science education*
