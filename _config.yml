@@ -83,11 +83,11 @@ author:
   name             : "Anastasia Menshikova"
   avatar           : "profilePicMay2025.jpg"
   bio              : "PhD in Analytical Sociology"
-  location         : "Norrköping, Sweden"
-  employer         : #"Institute for Analytical Sociology"
+  location         : "Dublin, Ireland"
+  employer         : #"Trinity College Dublin"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.ru/citations?user=GtFE9c0AAAAJ&hl=en"
-  email            : "anastasia.menshikova@liu.se"
+  email            : "menshika@tcd.ie"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "march_chagall"
+  twitter          : #"march_chagall"
   vine             :
   weibo            :
   xing             :
