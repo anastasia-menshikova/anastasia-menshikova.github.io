@@ -7,13 +7,16 @@ author_profile: true
 
 {% include base_path %}
 
-**Menshikova, A.**, Czymara, C., & van Tubergen, F. (2023). *Does media attention prior to unexpected events determine their impact on public opinion?*
+**Menshikova, A.**, Czymara, C., & van Tubergen, F. (2026). *Beyond the headlines? The limited impact of terrorism and media on immigration attitudes in Europe*
 (available upon request)
 
-**Menshikova, A.**, Hurtado Bodell, M., Magnusson, M., & Keuschnigg, M. (2023) *The parallel evolution of online and media immigration discourses*
+**Menshikova, A.**, Hurtado Bodell, M., Magnusson, M., & Keuschnigg, M. (2026) *How Crisis Reshapes Immigration Discourses Across Media Spheres, Sweden 2008--2020*
+(second R&R at European Sociological Review)
+
+**Menshikova, A.**, Hurtado Bodell, M., Larsson, E.C., & Magnusson, M. (2026) *Integrating social theory in text analysis: constrained topic models in social research* 
 (available upon request)
 
-**Menshikova, A.**, Hurtado Bodell, M., Larsson, E.C., & Magnusson, M. (2023) *Integrating social theory in text analysis: constrained topic models in social research* 
-(available upon request)
+Kunkeler, T., **Menshikova, A.**, & Nylén, A. (2026) *Capital and the Transition from Upper Secondary to Higher Education in Computing*
+R&R at ACM Transactions on Computing Education
 
-Lennert, F., Hurtado Bodell, M., Ibrahim, E., & **Menshikova, A.** (2023) *Do Swedish liberals drink lattes? A study of lifestyle polarisation along political lines in a multi-party system*
+**Menshikova, A.**, Vega, D., & Nylén, A. (2026) *Media discourse and the persistence of gender inequality in computer science education*
